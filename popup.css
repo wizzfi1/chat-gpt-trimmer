@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 380px;
+  background: #111;
+  color: #f3f3f3;
+}
+
+.wrap {
+  padding: 16px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+
+.row,
+.block,
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.block input,
+.block select {
+  flex: 1;
+}
+
+input[type="number"],
+select,
+button {
+  background: #1f1f1f;
+  color: #f3f3f3;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  cursor: pointer;
+  flex: 1;
+}
+
+button.danger {
+  border-color: #7a3030;
+}
+
+#status {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #bdbdbd;
+}
+
+#snapshots {
+  max-height: 320px;
+  overflow: auto;
+  margin-top: 12px;
+  border-top: 1px solid #333;
+  padding-top: 10px;
+}
+
+.snapshot {
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #181818;
+}
+
+.snapshot-head {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.snapshot-body {
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 160px;
+  overflow: auto;
+}
+
+.small-btn {
+  background: #202020;
+  border: 1px solid #444;
+  color: #f3f3f3;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 11px;
+  cursor: pointer;
+}
